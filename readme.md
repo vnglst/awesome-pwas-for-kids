@@ -13,6 +13,7 @@
 - [Finding Nora](https://finding-nora.com/) - learn to spell by finding the letters of your name.
 - [Peter and the Wolf](https://finding-nora.com/) - the classical fairy tale on music written by Sergei Prokofiev as a PWA.
 - [Little Alchemy 2](https://littlealchemy2.com/) - a lot of fun, addictive and educational. Suitable for kids > 4.
+- [Loulabi Éveil](https://loulabi.stratimaagency.workers.dev) - calm vocabulary game for ages 0 to 3, played together with a parent, in French, English and Korean.
 
 ## Just for fun
 
